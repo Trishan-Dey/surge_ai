@@ -1,0 +1,6 @@
+{
+  "name": "Surge",
+  "description": "Surge — a professional cloud-powered AI assistant with multi-service chat, persistent conversations, customizable settings, and smart voice support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

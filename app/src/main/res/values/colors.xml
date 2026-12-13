@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The exact colour StartupSplashScreen() paints, so the system window
+         behind it (and the Android 12+ system splash) has no visible seam. -->
+    <color name="splash_background">#030309</color>
+</resources>

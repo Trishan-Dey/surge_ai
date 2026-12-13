@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    dataExtractionRules (data_extraction_rules.xml) only applies on API 31+.
+    This file covers the same exclusion for older Android versions that still
+    support android:allowBackup (both adb backup and the legacy Auto Backup
+    for Apps feature).
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="surge_secure_prefs.xml"/>
+    <exclude domain="database" path="."/>
+</full-backup-content>

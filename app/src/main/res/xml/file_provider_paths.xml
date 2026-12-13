@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Matches DocumentAnalyzer/ApiService writing generated images to
+         context.filesDir/generated_images -->
+    <files-path name="generated_images" path="generated_images/" />
+    <!-- Generated videos (filesDir/generated_videos) shared from chat and Library. -->
+    <files-path name="generated_videos" path="generated_videos/" />
+    <!-- Camera captures and gallery/file attachments copied into app storage
+         from the unified chat attachment flow. -->
+    <files-path name="camera_captures" path="camera_captures/" />
+    <files-path name="chat_attachments" path="chat_attachments/" />
+</paths>

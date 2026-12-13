@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Surge is dark-first: the window is painted the same colour that
+         StartupSplashScreen() draws, so launch never flashes a white or
+         default-grey frame, on API 31+ (see values-v31) and below alike.
+         System bars stay transparent because every screen draws edge-to-edge
+         behind them. -->
+    <style name="Theme.Surge.Base" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- API 31+ overrides this in values-v31 to remove the system splash icon. -->
+    <style name="Theme.MyApplication" parent="Theme.Surge.Base" />
+
+</resources>

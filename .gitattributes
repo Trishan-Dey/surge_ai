@@ -1,0 +1,9 @@
+# Normalize line endings for the Android subtree only.
+* text=auto
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.bin binary
+*.onnx binary
+*.jks binary
+*.keystore binary

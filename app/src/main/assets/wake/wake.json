@@ -1,0 +1,46 @@
+{
+  "format": 2,
+  "contractVersion": "wake-lm-v1",
+  "phrase": "hey surge",
+  "license": "Synthetic smoke-test model (procedural tone/noise clips; no third-party data or models). Not a shippable wake word.",
+  "audio": { "sampleRate": 16000, "chunkSamples": 1280 },
+  "features": {
+    "windowMs": 25,
+    "hopMs": 10,
+    "nMels": 32,
+    "fMinHz": 20,
+    "fMaxHz": 7600,
+    "logFloor": 1e-8,
+    "framesPerStack": 32,
+    "strideFrames": 8,
+    "cmvnEpsilon": 1e-5
+  },
+  "model": {
+    "file": "hey_surge.onnx",
+    "inputName": "input",
+    "outputName": "score",
+    "inputShape": [1, 1, 32, 32],
+    "outputShape": [1, 1],
+    "sha256": "7d620cba40ab0f9f1ea7283e40ff9a340ceff3bc899a2f12f346e81a0c502afe",
+    "opset": 17
+  },
+  "detection": {
+    "threshold": 0.5,
+    "smoothingWindow": 3,
+    "refractoryMs": 1500
+  },
+  "provenance": {
+    "trainedAt": "2026-12-06",
+    "trainer": "android/tools/wake/train (PyTorch 2.15 CPU)",
+    "dataSources": ["synthetic generate.py (6 speaker-disjoint splits)"],
+    "notes": "Smoke-test only. val_acc 0.708 on synthetic data; ONNX parity max_abs_diff 8.94e-8. Not validated on real speech or device. Replace with real multi-speaker recordings before release.",
+    "training": {
+      "pipeline": "android/tools/wake/train",
+      "epochs": 5,
+      "dataset": "synthetic (generate.py, 6 speakers disjoint, 216/72/144 stacks)",
+      "valAcc": 0.708,
+      "onnxParityMaxAbsDiff": 8.94e-8,
+      "status": "smoke-test only; not validated on device or real speech"
+    }
+  }
+}

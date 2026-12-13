@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Surge</string>
+    <string name="wake_channel_name">Wake word</string>
+    <string name="wake_channel_description">Shown while Surge listens for “Hey Surge”. Audio is processed on this device and never uploaded.</string>
+    <string name="wake_notification_listening">Hey Surge — listening</string>
+    <string name="wake_notification_body">Say “Hey Surge” to start talking. Audio is analysed on this device only.</string>
+    <string name="wake_notification_unavailable">Hey Surge is not listening</string>
+    <string name="wake_notification_stop">Stop listening</string>
+</resources>
